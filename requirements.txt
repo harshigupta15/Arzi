@@ -13,6 +13,9 @@ mysql-connector-python>=9.0.0
 # Environment variables
 python-dotenv>=1.0.1
 
+# Timezone support
+pytz>=2024.1
+
 # Machine learning
 scikit-learn>=1.5.0
 pandas>=2.2.0
